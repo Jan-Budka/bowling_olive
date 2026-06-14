@@ -71,7 +71,7 @@ export default function VictoryScreen({ onRestart }: VictoryScreenProps) {
         <div className={styles.trophy}>🏆</div>
         <h1 className={styles.title}>GRATULUJEME!</h1>
         <p className={styles.subtitle} style={{ fontSize: '1.5rem', fontWeight: 'bold', color: 'var(--accent-gold)', marginBottom: '10px' }}>
-          Všechno nejlepší k svátku Mirulí! ❤️
+          Skvělá práce! ❤️
         </p>
 
         {/* Voucher ticket */}
